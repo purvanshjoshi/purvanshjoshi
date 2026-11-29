@@ -1,37 +1,9 @@
 {
   "login": "purvanshjoshi",
   "name": "Purvansh Joshi",
-  "fetched_at": "2026-11-28T10:29:48Z",
-  "total_contributions": 8152,
+  "fetched_at": "2026-11-29T10:27:16Z",
+  "total_contributions": 8186,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 19
-    },
-    {
-      "date": "2025-11-24",
-      "count": 2
-    },
-    {
-      "date": "2025-11-25",
-      "count": 1
-    },
-    {
-      "date": "2025-11-26",
-      "count": 2
-    },
-    {
-      "date": "2025-11-27",
-      "count": 8
-    },
-    {
-      "date": "2025-11-28",
-      "count": 10
-    },
-    {
-      "date": "2025-11-29",
-      "count": 34
-    },
     {
       "date": "2025-11-30",
       "count": 9
@@ -1478,15 +1450,19 @@
     },
     {
       "date": "2026-11-26",
-      "count": 84
+      "count": 80
     },
     {
       "date": "2026-11-27",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 36
     }
   ],
   "repos": [
