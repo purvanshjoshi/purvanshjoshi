@@ -8,7 +8,7 @@
 <a href="https://linkedin.com/in/purvansh-joshi"><img src="cards/tile-linkedin.svg" width="32.5%" alt="LinkedIn"></a>
 <a href="mailto:purvanshjoshi7534011576@gmail.com"><img src="cards/tile-email.svg" width="32.5%" alt="Email"></a>
 
-<img src="cards/activity.svg" width="100%" alt="Contributions per month: 8028 in the last 12 months, current streak 69 days">
+<img src="cards/activity.svg" width="100%" alt="Contributions per month: 8124 in the last 12 months, current streak 71 days">
 
 
 </div>
