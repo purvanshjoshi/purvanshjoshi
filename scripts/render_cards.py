@@ -49,7 +49,7 @@ PROFILE = {
     "line": "Cloud-native developer and LLM researcher building open-source ML systems.",
     "tags": ["CLOUD NATIVE", "RL", "LLM RESEARCH", "OPEN SOURCE"],
     "portrait": ROOT / "assets" / "portrait.jpg",  # delete the file to drop it
-    "portrait_ascii": True,  # draw the portrait as ASCII art instead of the photo
+    "portrait_ascii": False,  # draw the portrait as ASCII art instead of the photo
     "url": "https://portfolio-gray-one-24.vercel.app/",
 }
 
